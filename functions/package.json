@@ -1,0 +1,17 @@
+{
+	"name": "@forge-stack/functions",
+	"version": "0.0.0",
+	"type": "module",
+	"dependencies": {
+		"@openauthjs/openauth": "^0.4.3",
+		"@simplewebauthn/server": "^13.1.1",
+		"@forge-stack/core": "*",
+		"better-auth": "^1.2.12",
+		"better-fetch": "^1.1.2",
+		"drizzle-orm": "0.44.3",
+		"expo-passkey": "^0.2.0",
+		"hono": "^4.0.0",
+		"resend": "^4.5.1",
+		"sst": "*"
+	}
+}
